@@ -7,23 +7,28 @@ import sys
 
 
 def suggest_dish(ingredients):
-    """材料から料理とカロリーを返す"""
+    """材料からおすすめ料理と推定カロリーを返す"""
 
     if "卵" in ingredients and "ご飯" in ingredients:
         return "チャーハン", 550
-
     elif "卵" in ingredients and "パン" in ingredients:
         return "フレンチトースト", 400
-
     elif "パスタ" in ingredients and "ベーコン" in ingredients:
         return "カルボナーラ", 700
-
     elif "じゃがいも" in ingredients and "玉ねぎ" in ingredients:
         return "ポテトスープ", 250
-
     elif "鶏肉" in ingredients and "玉ねぎ" in ingredients:
         return "親子丼", 600
-
+    elif "豚肉" in ingredients and "キャベツ" in ingredients:
+        return "豚肉とキャベツの炒め物", 450
+    elif "うどん" in ingredients and "卵" in ingredients:
+        return "月見うどん", 420
+    elif "豆腐" in ingredients and "わかめ" in ingredients and "味噌" in ingredients:
+        return "わかめ入り味噌汁", 90
+    elif "ツナ" in ingredients and "ご飯" in ingredients:
+        return "ツナ丼", 500
+    elif "トマト" in ingredients and "チーズ" in ingredients:
+        return "トマトチーズ焼き", 220
     else:
         return "料理なし", 0
 
