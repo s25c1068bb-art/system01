@@ -1,4 +1,7 @@
-from system01.system01 import suggest_dish
+# SPDX-FileCopyrightText: 2026 Yudai Tsutsumida
+# SPDX-License-Identifier: BSD-3-Clause
+
+from foodsuggest import suggest_dish
 
 
 def test_fried_rice():
