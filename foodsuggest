@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 
 # SPDX-FileCopyrightText: 2026 Yudai Tsutsumida
@@ -38,8 +37,8 @@ def main():
 
     dish, calorie = suggest_dish(ingredients)
 
-    print(f"おすすめ料理: {dish}")
-    print(f"推定カロリー: {calorie} kcal")
+    print(dish)
+    print(calorie)
 
 
 if __name__ == "__main__":
