@@ -11,15 +11,15 @@
 ## テスト環境
 
 - OS: Ubuntu 24.04 LTS
-- Python: 3系
+- Python: 3.12
 
 ## ダウンロード
 
 以下のコマンドでリポジトリをダウンロードします。
 
 ```bash
-git clone https://github.com/s25c1068bb-art/system01.git
-cd system01
+$ git clone https://github.com/s25c1068bb-art/system01.git
+$ cd system01
 ```
 
 ## 使用方法
@@ -27,7 +27,7 @@ cd system01
 標準入力から材料を入力して実行します。
 
 ```bash
-echo "卵 ご飯" | python3 system01/system01.py
+$ echo "卵 ご飯" | ./foodsuggest
 ```
 
 ## 実行例
@@ -91,7 +91,7 @@ cd tests
 OK
 ```
 
-Ubuntu 24.04 LTS環境でテストを実行し、正常に動作することを確認しました。
+
 
 ## 権利関係・謝辞
 
@@ -99,8 +99,8 @@ Ubuntu 24.04 LTS環境でテストを実行し、正常に動作することを�
 - ライセンス: BSD 3-Clause License
 - 使用言語: Python
 
-本ソフトウェアはBSD 3-Clause Licenseの下で公開しています。詳細は `system01/LICENSE` を確認してください。
+本ソフトウェアはBSD 3-Clause Licenseの下で公開しています。詳細は LICENSE を確認してください。
 
-## 謝辞
 
-本課題の作成にあたり、授業で学んだ内容を参考にしました。
+
+
